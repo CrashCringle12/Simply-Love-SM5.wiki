@@ -55,4 +55,17 @@ This screen was put in place for the Fall 2020-2021 school year and has remained
 ## Minor Changes/Other
 * Timing Windows on Casual Mode are expanded in order to help new and random players feel the barrier for entry isn't as high as it may seem. After watching casual and random players play on the machine for a few years and barely be able to scrape by, I thought this was needed.
     * Timing Window Scale 1 -> 2.5
-* 
+* Option to choose Screen Filter Background Color
+    * Honestly, I did not expect this to actually be used. I personally don't really like the look of the non-black colors. I added the Rainbow option as a bit of a joke. I left the feature on the machine and to my surprise it's seen a lot of traction.
+* New Visual Styles
+    * PSU, Lucky, GotEm, Ice_Cream, Spades, and Boba
+    * Default Visual Style: PSU
+* Option to Randomize Visual Styles 
+* Additional Packs/Groups added to Casual Mode
+    * 2014 Billboard Hits
+    * DDRA
+    * DDRA20
+    * PSU SOWNDS
+    * RIME's Collection
+* Altered Casual Mode Default Song possibilities to include some of these new packs added to the mode
+
