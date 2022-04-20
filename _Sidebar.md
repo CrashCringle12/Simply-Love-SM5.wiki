@@ -19,7 +19,9 @@
 
 ## Player Guides
 * [All Cabby Specific Features](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Features)
+* [Cabby Specific Restraints](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Features)
 * [Good Reads Mode](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Good-Reads)
+* [Screenshot Gallery](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Gallery)
 * [Favoriting Songs](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Favorites)
 * [Viewing Favorites](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Favorites)
 * [Tech Notations](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Tech-Notations)
@@ -27,6 +29,13 @@
 * [How to Tech](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Technique)
 * [What is a Sideswitch](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Technique#Sideswitch) 
 * [Groovestats](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Groovestats)
+
+## Couples
+* [What is a Couples Chart?](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Couples)
+* [Where are the Couples Charts?](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Couples-packs)
+* [OnlyOneCouples vs BootCamp](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Couples-packs)
+* ["Old" Couples](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Couples-packs)
+* [Demonstrations](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Couples-Demonstration)
 
 ## Profiles
 * [Profile Achievements](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Achievements)
