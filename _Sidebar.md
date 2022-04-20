@@ -12,7 +12,7 @@
 ## Technical Guides
 * [Setting up Favorites](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Favorites-Setup)
 * [How Favorites work](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Favorites-Guide)
-* [Virtual Profiles](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Virtual-Profiles)
+* [Virtual Profiles](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Features#good-reads-mode--virtual-profiles)
 * [ITG vs FA+](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/ITG-vs-FA)
 * [Where do I get Songs?](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Downloading-Songs)
 * [Discord Rich Presence](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Discord-Integration)
@@ -20,7 +20,7 @@
 ## Player Guides
 * [All Cabby Specific Features](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Features)
 * [Cabby Specific Restraints](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Features)
-* [Good Reads Mode](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Good-Reads)
+* [Good Reads Mode](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Features#good-reads-mode--virtual-profiles)
 * [Screenshot Gallery](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Features#screenshot-gallery)
 * [Favorites Feature](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Features#favorites)
 * [Uncommon Modifiers](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Uncommon-Modifiers)
