@@ -52,7 +52,7 @@ The PSU Cab was permitted to stay active throughout the COVID-19 pandemic; howev
 
 This screen was put in place for the Fall 2020-2021 school year and has remained in place since then. With COVID restrictions changing, the player limit has long since been restored. This screen will likely be converted into a Safety Warning screen that still appears before gameplay.
 
-## Minor Changes/Other
+# Minor Changes/Other
 * Timing Windows on Casual Mode are expanded in order to help new and random players feel the barrier for entry isn't as high as it may seem. After watching casual and random players play on the machine for a few years and barely be able to scrape by, I thought this was needed.
     * Timing Window Scale 1 -> 2.5
 * Option to choose Screen Filter Background Color
