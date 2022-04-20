@@ -26,6 +26,7 @@ Here is a list of some Common and Uncommon Tech Notations and what they mean (Co
 * +/- - more or less of the tech notated
 * RS - Round Step
 * HS - Hold Switch (FS using holds; UPSH also is used in one other chart)
+* Note some sources do not make a distinction between `Laterals`, and `Crossovers/Crossunders`; however, some communities (i.e. PSU's DDM) typically make that distinction
 
 For quick reference as to what the patterns are for a lot of technique, Tana, a former senior member of DDRIllini made an [illustration](https://ddrillini.club/poster) on a whiteboard explaining 4-panel patterning to freshmen in their club. They later made available a really cool [poster version](https://gumroad.com/l/ddrillini) available in digital format for easy printing. It has been very useful educating new dance gamers both at ddrillini and PSU-DDM.
 
@@ -33,3 +34,7 @@ For quick reference as to what the patterns are for a lot of technique, Tana, a 
 
 A very extensive YouTube [video](https://youtu.be/QtgBRtwx0Q4) by VincentITG detailing tech notations as well as providing some video demonstration.
 https://youtu.be/QtgBRtwx0Q4
+
+## Other Resources
+
+[Basic Patterns](https://ddrcommunity.com/basic-patterns-that-you-need-to-know/) (Not necessarily considered tech)
