@@ -8,7 +8,7 @@
 * [Troubleshooting StepMania](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Troubleshooting-StepMania)
 * [USB Polling Issues](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/USB-Polling-Issues)
 
-# For players, casual dance gamers, club members
+# Player Guides
 ## USB Profiles
 
 * [Profile Avatars](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Profile-Avatars)
