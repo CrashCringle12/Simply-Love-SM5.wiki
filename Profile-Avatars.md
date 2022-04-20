@@ -1,4 +1,4 @@
-# Profile Avatars
+# Adding an Avatar to your Profile
 
 Starting with v4.9, Simply Love supports profile avatars.
 
