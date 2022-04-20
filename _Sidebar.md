@@ -26,8 +26,8 @@
 * [Viewing Favorites](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Favorites)
 * [Tech Notations](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Tech-Notations)
 * [Stamina Breakdowns](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Stamina-Breakdown)
-* [How to Tech](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Technique)
-* [What is a Sideswitch](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Technique#Sideswitch) 
+* [How to Tech](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Tech-Notations)
+* [What is a Sideswitch](https://www.youtube.com/watch?v=QtgBRtwx0Q4&t=325s) 
 * [Groovestats](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Groovestats)
 
 ## Couples
