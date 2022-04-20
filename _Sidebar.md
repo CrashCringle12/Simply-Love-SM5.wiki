@@ -1,4 +1,4 @@
-# Cabinet Owners, Admins, "Officers"
+# Technical Guides/Resources
 
 * [Home](https://github.com/CrashCringle12/Simply-Love-SM5/wiki)
 * [Installation](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Installation)
