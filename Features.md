@@ -39,3 +39,20 @@ Favorites can be accessed from the Sort Menu as shown below.
 In order to use favorites you must be on a profile! Favorites can be removed the same way they are added!
 
 **KNOWN ISSUES** If you are playing in TWO-PLAYER mode, you notice that your list of favorites now includes several separators throughout with an incorrect song count. This seems to be a bug with StepMania, and unfortunately was the only way to get this feature to work. It is purely visual and has no effect on your favorites listing or gameplay. Both players should be able to view their respective favorites without issue otherwise.
+
+## Money Legend
+We often see new players very confused when approaching the machine. From presuming touchscreen functionality to searching for the credit card reader, new players are often perplexed by the intricacies of Cabby. I hope to make the experience a lot easier and straightforward for new players and maybe one day make them into a not-so-new player. One of the big and unfortunate misconceptions about cabby is that the machine is either free or costs strictly a dollar. This screen aims to catch a new player and explain the pricing. It might not be free, but it's definitely a lot cheaper than $1. The text is editable in `en.ini`
+
+![](https://i.imgur.com/1TUPzDj.png) 
+
+## COVID/Safety Warning
+The PSU Cab was permitted to stay active throughout the COVID-19 pandemic; however, in order to do so I had to hastily draft up a letter of standards and practices we would adhere to throughout it. In the letter I offered to create a new screen that would show up before gameplay instructing players of some of these guidelines. The letter was quickly responded to, responded before the screen even existed which meant that would need to change before any officials came to cabby. Thanks to the help of @quietly-turning and @Jeremy who did graphic design at a rest stop to get this up.
+
+![](https://i.imgur.com/7D55olf.jpg)
+
+This screen was put in place for the Fall 2020-2021 school year and has remained in place since then. With COVID restrictions changing, the player limit has long since been restored. This screen will likely be converted into a Safety Warning screen that still appears before gameplay.
+
+## Minor Changes/Other
+* Timing Windows on Casual Mode are expanded in order to help new and random players feel the barrier for entry isn't as high as it may seem. After watching casual and random players play on the machine for a few years and barely be able to scrape by, I thought this was needed.
+    * Timing Window Scale 1 -> 2.5
+* 
