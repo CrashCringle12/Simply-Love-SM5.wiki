@@ -61,6 +61,11 @@ This screen was put in place for the Fall 2020-2021 school year and has remained
     * PSU, Lucky, GotEm, Ice_Cream, Spades, and Boba
     * Default Visual Style: PSU
 * Option to Randomize Visual Styles 
+* When two players are selecting their profiles, both players must select their profiles before moving forward.
+    * Previously, one player could choose and move on before the other was ready
+    * Added a cursor to show selected profile
+* SelectProfile starts on Guest instead of the first profile
+    * The Select Profile screen is always present on cabby. New players often end up just picking the first profile they are set on which was `Laurence`. With the additional of Profile based achievements this became a bit of an issue.
 * Additional Packs/Groups added to Casual Mode
     * 2014 Billboard Hits
     * DDRA
