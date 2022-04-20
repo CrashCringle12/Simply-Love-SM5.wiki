@@ -53,8 +53,24 @@ The PSU Cab was permitted to stay active throughout the COVID-19 pandemic; howev
 This screen was put in place for the Fall 2020-2021 school year and has remained in place since then. With COVID restrictions changing, the player limit has long since been restored. This screen will likely be converted into a Safety Warning screen that still appears before gameplay.
 
 ## Good Reads Mode & "Virtual Profiles"
-
 ![](https://i.imgur.com/dwLsDcC.png)
+
+For a full information on the Good Reads tournament view the [Good Reads](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Tournaments#Good-Reads) page. Good Reads Mode functions no differently than ITG mode. The mode exists the enable certain good reads features that are not available otherwise. The most notable of these features is the idea of being able to use a "Virtual Profile." In Good Reads mode there is now an option to Select Profile in the middle of a session through the Sort Menu. This brings back the Select Profile screen for both players allowing them to choose a profile. 
+
+![](https://i.imgur.com/WNNhk9b.png)
+
+The difference between Selecting a profile in good reads mode vs at the start is that this **only** pulls all of the profile's settings and information. You are still technically _signed in_ as the profile you chose at start. Choosing a profile here allows you to quickly switch settings in the middle of a session.
+There are a few use cases for this (Mainly oriented for public cabs):
+* Running the Good Reads tournament
+* Late joining another player in a session and wanting to quickly enable your settings
+* Wanting to view the settings of another player without signing in as them.
+
+Another use case that would prove useful for people on their own setup (Note however, this wasn't the intended purpose for this feature but it _could_ be used this way) :
+* Having Multiple profiles that exist as different settings for different styles/modes 
+    * For example, you could create four profiles called "Stamina," "Gimmicks," "Standard," and "Couples." apply your couples settings to this profile.
+![](https://i.imgur.com/2ruAtot.png)
+
+If you check the bottom of the screen you can see that I had already chosen the `Lamar` profile. By choosing `Stamina` here, I will changing my current settings (Speed Mod, Mini, Filter, FA+ Windows, etc.) to `Stamina` for this **current** session. This does not modify the settings for the `Lamar` profile but allows us to _virtually_ change profiles, but not actually. This could be used for having multiple settings presets as described above. However, I would probably recommend a bit of a UI change for this new Select Profile screen if that becomes an actually used use-case.
 
 # Minor Changes/Other
 * Timing Windows on Casual Mode are expanded in order to help new and random players feel the barrier for entry isn't as high as it may seem. After watching casual and random players play on the machine for a few years and barely be able to scrape by, I thought this was needed.
