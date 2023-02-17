@@ -4,7 +4,7 @@ Junior UPS (University Park StepCharts) Makes Potential Stars
 
 # Overview
 
-J.U.M.P.S is an annual 4-panel tournament hosted at the Pennsylvania State University by their Rhythm gaming club known as the "Dance Dance Maniacs." The tournament series began in spring 2020 when an influx in new club members expressed interest in participating in their own tournament free from the terror of more experienced players. The first ever tournament was ran by Crash Cringle, former president of DDM, on January 8th, 2020 and was a smashing success. After the first iteration, JUMPS became a club tradition and has became an annual occurrence every year since.
+J.U.M.P.S is an annual 4-panel tournament hosted at the Pennsylvania State University by their Rhythm gaming club known as the "Dance Dance Maniacs." The tournament series began in spring 2020 when an influx in new club members expressed interest (namely Redbeast) in participating in their own tournament free from the terror of more experienced players. In order to give everyone the chance to win, you are able to choose the difficulty in addition the song on your pick. The first ever tournament was ran by Crash Cringle, former president of DDM, on January 8th, 2020 and was a smashing success. After the first iteration, JUMPS became a club tradition and has became an annual occurrence every year since.
 
 # Tournament Rules
 
@@ -43,11 +43,17 @@ The rules for J.U.M.P.S were based on the rules for Good Reads and U.P.S; howeve
        * That is unable to pass an ITG 11, you are eligible to join the tournament.
        * The tournament is oriented towards new and less experienced club members. If you are unable to pass an 11, you can join!
    * If you are neither a club member nor alumni...
-       * The tour
+       * The tournament is catered towards new and inexperienced members of the Dance Dance Maniacs. If you are local to the area and active in the DDM community, it's possible to be eligible for the tournament; however, that is at the discretion of the TOs.
+      
 
- 
 # Simfile Submission Guidelines
 
-Participants are able to
-## Rules
+Participants are able to submit up to 3 charts to the pack. The criteria for song submission is as follows:
+   * **The simfile must be less than 3:30.** The total play time of the file cannot be 3:30 or greater. At all. 
+   * Gimmicks are permitted in the tournament; however, the difficulty of the gimmicks will be incorporated into it's considered level and may be rejected if it is considered too difficult
+   * Notwithstanding the aforementioned restrictions, your submissions can be as easy or hard, plain or gimmicky, slow or fast, or reasonable or ridiculous as you like. Use this to your advantage.
+   * The charts must be present on the cab. Charts that are not present on the cab are subject to rejection via TO discretion.
+   
+   * The chart's difficulty cannot be greater than an ITG 10.
+   
 
