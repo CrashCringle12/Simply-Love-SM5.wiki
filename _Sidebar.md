@@ -51,6 +51,6 @@
 * [Profile Avatars](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Profile-Avatars)
 
 # Tournaments
-* [J.U.M.P.S](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/JUMPS)
+* [J.U.M.P.S](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/J.U.M.P.S)
 * [U.P.S](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/UPS)
 * [R.I.P](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/RIP)
