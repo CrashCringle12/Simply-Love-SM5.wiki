@@ -1,5 +1,5 @@
 # The J.U.M.P.S Tournament
-Junior UPS (University Park StepCharts) Makes Potential Stars
+Junior UPS (University Park StepCharts) Make Potential Stars
 
 J.U.M.P.S is an annual 4-panel tournament hosted at the Pennsylvania State University by their Rhythm gaming club known as the "Dance Dance Maniacs." The tournament series began in spring 2020 when an influx in new club members expressed interest (namely Redbeast) in participating in their own tournament free from the terror of more experienced players. In order to give everyone the chance to win, you are able to choose the difficulty in addition the song on your pick. The first ever tournament was ran by Crash Cringle, former president of DDM, on January 8th, 2020 and was a smashing success. After the first iteration, JUMPS became a club tradition and has became an annual occurrence every year since.
 
