@@ -1,4 +1,5 @@
 # The J.U.M.P.S Tournament
+
 Junior UPS (University Park StepCharts) Make Potential Stars
 
 J.U.M.P.S is an annual 4-panel tournament hosted at Penn State University main campus by the Dance Dance Maniacs club.  The tournament series began in spring 2020 when an influx in new club members expressed interest (namely Redbeast) in the idea of participating in their own tournament free from the terror of more experienced players.  In order to give everyone the chance to win, competitors are able to choose both the song *and the difficulty* on their pick. 
@@ -7,30 +8,40 @@ The first ever tournament was run by Crash Cringle, former president of DDM, on 
 
 # Tournament Rules
 
-The rules for J.U.M.P.S were based on the rules for Good Reads and U.P.S; however, there are several nuances to JUMPS that sets the tournament apart. The tournament is a standard Swiss Style bracket, the top ~6 participants will move on to a Single Elimination bracket. Participants are able to select any 3 songs of their choosing from the cab to be entered into the pack. The specific rules of the tournament are as follows:
+The rules for J.U.M.P.S were based on the rules for Good Reads and U.P.S; however, there are several nuances to JUMPS that sets the tournament apart.
 
-   * Seeding will be based on the order in which people register for the tournament.
+### Similarities to Other Tournaments
+* The tournament pack is comprised of songs suggested by participants
 
-   * Tie-breakers will be chosen from the pack using the machine's "Portal" feature.
-   
-   * The player with the highest final percentage (either passing or failing) wins the song.
+* Each competitor is allowed to submit 3 songs from Cabby
 
-   * Tie-breakers will be chosen from the pack using the machine's "Random" feature.
+* Matches are best of three in pick-pick-random, using the machine's "Portal" feature for random if needed
 
-   * At the beginning of each match, an intense match of Rock, Paper, Scissors will determine which player chooses his or her preferred pad or song pick order, then the other player decides the remaining option.
+* The tournament is structured as a standard "Swiss Style" bracket, with the top ~6 participants moving on to the final Single Elimination bracket
 
-   * During a match, you should stay on your side of the pad and not touch your opponent or obstruct his or her field of vision. Verbal distractions are allowed up to the extent that they cannot bother other people in the area. The audience is also allowed (and encouraged) to create verbal distractions.
-   * If you are picking the song, you are also able to pick the difficulty. Both players are required to play the selected difficulty.
+* Seeding will be based on the order in which people register for the tournament.
 
-   * You cannot select any difficulty greater than an ITG 10. Some songs may be contested and whether they fit under this category is the TOs discretion
+* The player with the highest final percentage (either passing or failing) wins the song.
 
-   * You may not pick the same difficulty on the same song more than once.
+* At the beginning of each match, an intense match of Rock, Paper, Scissors will determine which player chooses his or her preferred pad or song pick order, then the other player decides the remaining option.
 
-   * If your opponent fails, you are allowed to play the rest of the song unless otherwise noted.
+* During a match, you should stay on your side of the pad and not touch your opponent or obstruct his or her field of vision. Verbal distractions are allowed up to the extent that they cannot bother other people in the area. The audience is also allowed (and encouraged) to create verbal distractions.
 
-   * You will be disqualified if you don't show up in time for your match. 
+* If your opponent fails, you are allowed to play the rest of the song unless otherwise noted.
 
-   * You can't use any peripherals or humans as an aide while playing any of the charts.
+* You will be disqualified if you don't show up in time for your match. 
+
+* You can't use any peripherals or humans as an aide while playing any of the charts.
+
+### Key Differences From Other Tournaments
+* If you are picking the song, you are also able to pick the difficulty. Both players are required to play the selected difficulty.
+
+* You cannot select any difficulty greater than an ITG 10. Some songs may be contested and whether they fit under this category is the TOs discretion
+
+* You may not pick the same difficulty on the same song more than once.
+
+* Tie-breakers will be chosen from the pack using the machine's "Portal" feature.
+
 
 
 # Can I join J.U.M.P.S?
@@ -56,3 +67,9 @@ Participants are able to submit up to 3 charts to the pack. The criteria for son
    * The chart's difficulty cannot be greater than an ITG 10.
    
 
+# Other Notes
+* The TOs may add additional "songs of note" to the pack in order to help ensure a more diverse, fun, balanced, and/or pleasant experience for the participants. These additional songs are typically songs frequently played by the participants or Minigame songs that require minimal dance game ability to complete. This is at the TOs discretion and these songs are revealed with the J.U.M.P.S pack's release
+
+![Banner](https://user-images.githubusercontent.com/30600688/220170858-de336f95-51be-47ec-85c6-29ff8e8036be.png)
+![Banner](https://user-images.githubusercontent.com/30600688/220170223-62d9add0-ea45-4a39-9454-4650cb585363.png)
+![Banner](https://user-images.githubusercontent.com/30600688/220170685-8d0a2318-92ac-4ca7-9b45-2a9a356d9dc4.png)
