@@ -53,4 +53,6 @@
 # Tournaments
 * [J.U.M.P.S](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/J.U.M.P.S)
 * [U.P.S](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/UPS)
+* [R.I.G.H.T.S](https://github.com/CrashCringle12/RIGHTS-1/wiki)
+* [Good Reads](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/GoodReads)
 * [R.I.P](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/RIP)
