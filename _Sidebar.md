@@ -50,6 +50,9 @@
 * [Moving Profile to USB](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/USB-Profiles)
 * [Profile Avatars](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Profile-Avatars)
 
+## Preferred Sorting
+* [Preferred Sorting](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Preferred-Sort)
+* [What is Preferred Sort](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Favorites-Setup)
 # Tournaments
 * [J.U.M.P.S](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/J.U.M.P.S)
 * [U.P.S](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/UPS)
