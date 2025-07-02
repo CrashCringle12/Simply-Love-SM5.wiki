@@ -1,0 +1,57 @@
+## Understanding Preferred Sort
+
+Preferred Sorting is a way to create custom song groups (known as "Sections") in the Music Wheel without needing to rearranging the physical location of the songs on your device. The most common use case for leveraging Preferred Sorting is alleviating the need to create a new pack just to have a place to access specific songs (such us creating a "Favorite Songs" pack, creating packs to act as "Playlists", or creating tournament packs that use songs already present on the machine).
+
+Preferred Sorting is a feature originally present in StepMania 5 that has seen improvements in ITGMania. For information specifically on SM5 preferred sorting please refer to: https://github.com/stepmania/stepmania/wiki/Preferred-Sort. Going forward this document will discuss Preferred sorting as it applies to ITGMania and it's default theme, Simply Love.
+
+Preferred sorting allows you to defien a custom order for displaying songs in the music wheel. It relies on a text-based files which specify which songs to include, how they should be grouped, and their exact display order.
+
+---
+
+### Structure of a Preferred Sort File
+
+The format is as follows:
+```text
+---Section Name
+SongGroup/SongFolder   # Explicitly define a song from a specific group
+SongTitle              # Implicitly define a song 
+SongGroup/*            # Include all songs from a specific group
+```
+
+- `---` starts a new section (displayed as a sub-category in the music wheel).
+- Sections continue until another `---` appears or until the end of the file.
+- You must have at least one section defined in the file for it to be parsed correctly.
+- `SongGroup` refers to the name of the song's pack folder as it is written on disk (This may be different from the pack's displayed title)
+- `SongFolder` refers to the name of the song folder as it is written on disk (This may be different from the song's displayed title)
+- `SongTitle` refers to the song's folder (above) or it's `{TITLE} {SUBTITLE}`  (using transliterated titles first if available)
+- The wildcard `*` includes every song within the specified group.
+- Lines with either a missing or invalid song (due to typos or non-existent folders) are simply ignored without causing errors.
+- A section named `Unlocks` will appear at the very bottom if you've utilized the engines Unlock System and have unlocks on your profile (This is not related to SRPG/ITL at this time)
+- Individual songs are found by using ``SONGMAN->FindSong()`` under the hood.
+
+Here is an example:
+```text
+---Penn State Local Tournament 1
+UPS 3/Mouse Dance
+Easy As Pie 6/*
+FA and Chill 2/BIPP
+Lips Are Movin
+---Penn State Local Tournament 2
+AJAX's Small Assortments/[AJAX] Better Off Alone
+FA and Chill 2/*
+Cringle Conservation/call me maybe
+J.U.M.P.S. 2/*
+---Penn State Local Tournament 3
+Cringle Asylum/*
+UPS 4/wah-propaganwah (habstrakt remix) (ddrillini remix)
+```
+
+In this example this sort will have 3 `Sections` called Penn State Local Tournament 1, 2, and 3. The first section will be called "Penn State Local Tournament 1" and have Mouse Dance from UPS 3, the entirety of the Easy As Pie 6 pack, BIPP from FA and Chill 2, and the first song found that is called Lips are Movin.
+
+### Using Preferred Sort
+
+
+
+
+
+
