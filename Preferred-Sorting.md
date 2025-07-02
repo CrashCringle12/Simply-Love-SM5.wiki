@@ -69,4 +69,21 @@ Place your desired text file in the Other folder of your theme and ensure it is 
 In the `[GameState]` section of your metrics.ini, add `DefaultSort="Preferred"`. (This metrics value is also in ScreenSelectMusic but it doesn't do anything there, so ignore it)
 
 
+## Frequently Asked Questions (FAQ)
+- **Q:** How does ITGMania determine song order within a section?\
+  **A:** By default, songs appear exactly in the order listed in the file.
 
+- **Q:** How does ITGMania determine section order?\
+  **A:** Sections will appear exactly in the order listed in the file.
+
+- **Q:** What happens if a song is listed in the file but is not found?\
+  **A:** This line will simply be ignored, no errors will be thrown.
+
+- **Q:** What happens if I don't put any sections in the file?\
+  **A:** The file will be read as having no songs listed.
+
+- **Q:** Is there a way to test if a line will find the song?\
+  **A:** Yes, you can use `SONGMAN:FindSong(line)`. Where line is a line as you've written in the file. If this method returns a song, then Preferred Sort will be able to locate it.
+
+- **Q:** What is the format for the file? Are there any special characters?\
+  **A:** Yes, please see the "Structure of a Preferred Sort File" section above.
