@@ -6,9 +6,7 @@ Preferred Sorting is a feature originally present in StepMania 5 that has seen i
 
 Preferred sorting allows you to defien a custom order for displaying songs in the music wheel. It relies on a text-based files which specify which songs to include, how they should be grouped, and their exact display order.
 
----
-
-### Structure of a Preferred Sort File
+## Structure of a Preferred Sort File
 
 The format is as follows:
 ```text
@@ -28,7 +26,7 @@ SongGroup/*            # Include all songs from a specific group
 - Lines with either a missing or invalid song (due to typos or non-existent folders) are simply ignored without causing errors.
 - A section named `Unlocks` will appear at the very bottom if you've utilized the engines Unlock System and have unlocks on your profile (This is not related to SRPG/ITL at this time)
 - Individual songs are found by using ``SONGMAN->FindSong()`` under the hood.
-
+---
 Here is an example:
 ```text
 ---Penn State Local Tournament 1
@@ -48,23 +46,27 @@ UPS 4/wah-propaganwah (habstrakt remix) (ddrillini remix)
 
 In this example this sort will have 3 `Sections` called Penn State Local Tournament 1, 2, and 3. The first section will be called "Penn State Local Tournament 1" and have Mouse Dance from UPS 3, the entirety of the Easy As Pie 6 pack, BIPP from FA and Chill 2, and the first song found that is called Lips are Movin.
 
-### Using Preferred Sort
-There are two ways a theme can set the preferred sort:
+## Using Preferred Sort
+There are two* ways a theme can set the preferred sort:
 
-### 
-### Manual [Legacy] way
-On ScreenSelectMusic, you will need to change the `SortOrder` to `SortOrder_Preferred` and additionally use `SONGMAN:SetPreferredSongs()` to specify the name of your preferred sort. ITGMania has backwards compatibility with SM5, meaning if SetPreferredSongs() is used without its second parameter set as `true`, you MUST prefix your file with `SongManager ` and place it in your theme's `Other` folder. So
+### Setting via Lua
+On ScreenSelectMusic, you will need to change the `SortOrder` to `SortOrder_Preferred` and additionally use [SONGMAN:SetPreferredSongs()](https://quietly-turning.github.io/Lua-For-SM5/LuaAPI?engine=ITGmania&version=v1.0.2#Singletons-SongManager-SetPreferredSongs) to specify the name of your preferred sort. This method has two parameters as described [here](https://quietly-turning.github.io/Lua-For-SM5/LuaAPI?engine=ITGmania&version=v1.0.2#Singletons-SongManager-SetPreferredSongs). The isAbsolute parameter allows for ITGMania to maintain backwards compatibility with SM5. This means if SetPreferredSongs() is used without its second parameter set as `true`, you MUST prefix your file with `SongManager ` and place it in your theme's `Other` folder. 
+
 ```lua
 SCREENMAN:GetTopScreen():GetMusicWheel():ChangeSort("SortOrder_Preferred"); // Changes the SortOrder to Preferred
 SONGMAN:SetPreferredSongs("NameOfMySort.txt"); // Specifies the name of the file defining the songs/sections in our desired preferred sort.
 ```
-Would attempt to use `{Theme Folder}/Other/SongManager NameOfMySort.txt` as my preferred sort.
+Where this would attempt to use `{Theme Folder}/Other/SongManager NameOfMySort.txt` as my preferred sort.
+```lua
+SCREENMAN:GetTopScreen():GetMusicWheel():ChangeSort("SortOrder_Preferred"); // Changes the SortOrder to Preferred
+SONGMAN:SetPreferredSongs("./path/to/NameOfMySort.txt", true); // Specifies the absolutePath of the file defining the songs/sections in our desired preferred sort.
+```
+Where this would attempt to use `./path/to/NameOfMySort.txt` as my preferred sort.
 
 ### Metrics way
-Make sure your text file in the Other folder of your theme is named `SongManager PreferredSongs.txt`.
+Place your desired text file in the Other folder of your theme and ensure it is explicitly named `SongManager PreferredSongs.txt`.
 
 In the `[GameState]` section of your metrics.ini, add `DefaultSort="Preferred"`. (This metrics value is also in ScreenSelectMusic but it doesn't do anything there, so ignore it)
-
 
 
 
