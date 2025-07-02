@@ -2,7 +2,7 @@
 
 Preferred Sorting is a way to create custom song groups (known as "Sections") in the Music Wheel without needing to rearranging the physical location of the songs on your device. The most common use case for leveraging Preferred Sorting is alleviating the need to create a new pack just to have a place to access specific songs (such us creating a "Favorite Songs" pack, creating packs to act as "Playlists", or creating tournament packs that use songs already present on the machine).
 
-Preferred Sorting is a feature originally present in StepMania 5 that has seen improvements in ITGMania. For information specifically on SM5 preferred sorting please refer to: https://github.com/stepmania/stepmania/wiki/Preferred-Sort. Going forward this document will discuss Preferred sorting as it applies to ITGMania and it's default theme, Simply Love.
+Preferred Sorting is a feature originally present in StepMania 5 that has seen improvements in ITGMania. For information specifically on SM5 preferred sorting please refer to: https://github.com/stepmania/stepmania/wiki/Preferred-Sort. Going forward this document will discuss Preferred sorting as it applies to ITGMania.
 
 Preferred sorting allows you to defien a custom order for displaying songs in the music wheel. It relies on a text-based files which specify which songs to include, how they should be grouped, and their exact display order.
 
@@ -49,8 +49,21 @@ UPS 4/wah-propaganwah (habstrakt remix) (ddrillini remix)
 In this example this sort will have 3 `Sections` called Penn State Local Tournament 1, 2, and 3. The first section will be called "Penn State Local Tournament 1" and have Mouse Dance from UPS 3, the entirety of the Easy As Pie 6 pack, BIPP from FA and Chill 2, and the first song found that is called Lips are Movin.
 
 ### Using Preferred Sort
+There are two ways a theme can set the preferred sort:
 
+### 
+### Manual [Legacy] way
+On ScreenSelectMusic, you will need to change the `SortOrder` to `SortOrder_Preferred` and additionally use `SONGMAN:SetPreferredSongs()` to specify the name of your preferred sort. ITGMania has backwards compatibility with SM5, meaning if SetPreferredSongs() is used without its second parameter set as `true`, you MUST prefix your file with `SongManager ` and place it in your theme's `Other` folder. So
+```lua
+SCREENMAN:GetTopScreen():GetMusicWheel():ChangeSort("SortOrder_Preferred"); // Changes the SortOrder to Preferred
+SONGMAN:SetPreferredSongs("NameOfMySort.txt"); // Specifies the name of the file defining the songs/sections in our desired preferred sort.
+```
+Would attempt to use `{Theme Folder}/Other/SongManager NameOfMySort.txt` as my preferred sort.
 
+### Metrics way
+Make sure your text file in the Other folder of your theme is named `SongManager PreferredSongs.txt`.
+
+In the `[GameState]` section of your metrics.ini, add `DefaultSort="Preferred"`. (This metrics value is also in ScreenSelectMusic but it doesn't do anything there, so ignore it)
 
 
 
