@@ -53,8 +53,8 @@
 ## Preferred Sorting
 * [Preferred Sorting](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Preferred-Sorting)
 * [Favorites](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Favorites-Setup)
-* [Playlists](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Favorites-Setup)
-* [Favorites vs Playlists](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Favorites-Setup)
+* [Playlists](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Playlists)
+* [Favorites vs Playlists](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/Playlists#favorites-vs-playlists)
 
 # Tournaments
 * [J.U.M.P.S](https://github.com/CrashCringle12/Simply-Love-SM5/wiki/J.U.M.P.S)
