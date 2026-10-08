@@ -25,4 +25,5 @@ Step 2) Create a ``Songs`` folder inside of the StepMania folder on your flash d
 Step 3) Inside your new ``Songs`` folder place the folders containing your songs. Do **not** place whole packs in the Songs folder. StepMania will basically treat everything in your ``Songs`` folder as its own pack named ``[Your Profile Display Name Here]``
 
 Let's take a look at an example of the proper File Hierarchy in your USB showing Custom Songs
-![](https://media.discordapp.net/attachments/352236576169918465/966119243898843206/unknown.png)
+
+<img width="533" height="444" alt="unknown" src="https://github.com/user-attachments/assets/e42393a2-a4c7-49ec-92c1-2c8ef99518e7" />
